@@ -6,7 +6,7 @@
 </div>
 
 > [!WARNING]
-> **DMCA notice and information** This repository was created for informational purposes: Unfortunately, the DMCA hit me too. Soon I’ll set up an email address where you’ll be free to reach out to me for the original file I had posted. Obviously, I want to be clear that I take zero responsibility for any bans from the Wand platform or any other suspension issues. This repo and the resulting files were created and restored solely for experimentation and testing in safe environments, and the developers condemn any harmful use against the platform in question! At your service, Beluga_133!.
+> **DMCA notice and information** This repository was created for informational purposes: Unfortunately, the DMCA hit me too. For more information my contact is “beluga.133.info@gmail.com” you’ll be free to reach out to me for the original file I had posted. Obviously, I want to be clear that I take zero responsibility for any bans from the Wand platform or any other suspension issues. This repo and the resulting files were created and restored solely for experimentation and testing in safe environments, and the developers condemn any harmful use against the platform in question! At your service, Beluga_133!.
 
 > [!NOTE]
 > **Restored files.** The files removed by the DMCA takedown have been reconstructed so the project builds from this repository again. There is already a compiled version ready to use in the repo. But the source code is available and also ready for inspections. I know that in the readme of the project it says that they will never publish executable but I preferred to include it anyway. Restoration contributed by [@Beluga133](https://github.com/Beluga133).
